@@ -1,4 +1,4 @@
-<img src="https://cloud.githubusercontent.com/assets/6016780/12201611/512551b6-b5f3-11e5-93e1-f77c8e067a35.png" />  
+<img src="https://cloud.githubusercontent.com/assets/6016780/12201916/dd2e33d4-b5f4-11e5-8c0d-a2ce34514863.png" />  
 The **monetary mass** is administered by the **mint**.  
 The **mint** executes monetary policy proposals voted by all **commoners**. In case of a DAO, voted at the DAO. Once voted, the monetary policy becomes **law**, and is executed by the **mint**.  
    
