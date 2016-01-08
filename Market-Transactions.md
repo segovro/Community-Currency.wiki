@@ -12,3 +12,5 @@
 Anybody, including anonymous accounts, can make transactions in **cHp** by paying with the **positive balance** of cHp in their **wallets**.  
 Additionally, commoners can make transactions by paying with the **positive balance** of cHp in their **credit lines**.   
 Every transactions has a **demurrage** that goes to the Commons wallet.
+
+**[Try youself the mockup](http://communitycurrency.website/budget.html)**
