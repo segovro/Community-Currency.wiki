@@ -9,6 +9,6 @@
 <img src="https://cloud.githubusercontent.com/assets/6016780/12201882/9f13dbee-b5f4-11e5-84b1-95be61546c89.png" width="100" />  
 
 
-Anybody, including anonymous accounts, can make transactions by paying with the **positive balance** of cHp in their **wallets**.  
+Anybody, including anonymous accounts, can make transactions in **cHp** by paying with the **positive balance** of cHp in their **wallets**.  
 Additionally, commoners can make transactions by paying with the **positive balance** of cHp in their **credit lines**.   
 Every transactions has a **demurrage** that goes to the Commons wallet.
