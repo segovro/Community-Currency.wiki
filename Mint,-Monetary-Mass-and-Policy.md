@@ -19,6 +19,8 @@ The proposal sets a goal in **inflation**.
 ** Members **welcome Amount** in cHp (community HOUR pay), thus activating market   
 ** Members welcome **Reputation** in UoT (Units of Trust), thus activating 
 
+**[Try youself the mockup](http://communitycurrency.website/budget.html)**
+
 ***
 *"...but money has become by convention a sort of representative of demand; and this is why it has the name 'money' (nomisma) - because it exists not by nature but by law (nomos) and it is in our power to change it ..." Aristotle, Nicomachean Ethics [1133b 1]*  
 
