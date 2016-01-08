@@ -16,6 +16,9 @@ The commons budget consists of:
 3. **Payback** of credits  
 4. **Destruction** of money by the mint
 
+#Optimization  
+The budget is optimized to obtain the maximum income, and thus **optimizing the Commons**, by stimulating the market with public works and letting the market flourish without excesive public funding requests.  
+
 #Currency value
 In this market, all salaries compare to the **Civil servants salary**, and all other prices accordingly. In average, the Civil servants salary is **one cHp per hour**. The **VALUE** of the cHp is equivalent to the goods a civil servant should be able to buy with one HOUR of work.  
 
