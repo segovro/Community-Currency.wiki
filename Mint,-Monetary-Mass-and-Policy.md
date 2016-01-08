@@ -1,6 +1,7 @@
 The **monetary mass** is administered by the **mint**.  
-The **mint** executes monetary policy proposals voted by all **commoners**. In case of a DAO, voted at the DAO. Once voted, the monetary policy becomes **law**, and is executed by the **mint**.     
-The proposal analyzes:    
+The **mint** executes monetary policy proposals voted by all **commoners**. In case of a DAO, voted at the DAO. Once voted, the monetary policy becomes **law**, and is executed by the **mint**.  
+   
+The proposal analyzes:  
 1. The total monetary mass, minted money and credit money   
 2. The monetary mass at commoners wallets and at other wallets  
 3. The total available reputaton for new credits  
