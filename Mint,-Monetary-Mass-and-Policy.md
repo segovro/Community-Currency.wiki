@@ -19,6 +19,6 @@ The proposal sets a goal in **inflation**.
 ** Members welcome **Reputation** in UoT (Units of Trust), thus activating 
 
 ***
-*"...but money has become by convention a sort of representative of demand; and this is why it has the name 'money' (nomisma) - because it exists not by nature but by **law** (nomos) and it is in our power to change it ..." Aristotle, Nicomachean Ethics [1133b 1]*  
+*"...but money has become by convention a sort of representative of demand; and this is why it has the name 'money' (nomisma) - because it exists not by nature but by law (nomos) and it is in our power to change it ..." Aristotle, Nicomachean Ethics [1133b 1]*  
 
 <img src="http://www2.open.ac.uk/openlearn/business_thinkers_static/images/aristotle.gif" width="200" />
