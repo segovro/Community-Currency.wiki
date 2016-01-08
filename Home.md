@@ -1,4 +1,4 @@
-# Welcome to the Community-Currency wiki!
+# Welcome to the ethereum Community-Currency DAPP wiki!
 The currency is named **_community HOUR pay_**  
 The currency symbol is **_cHp_**  
 The currency logo is   
