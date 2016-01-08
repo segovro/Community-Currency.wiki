@@ -5,4 +5,5 @@ The currency logo is
 <img src="https://cloud.githubusercontent.com/assets/6016780/12201965/3411e66e-b5f5-11e5-856f-23beeca679c3.jpg" alt="sand clock" width="200">  
 We measure all values against the value of one **HOUR** of service of our **commoners** to the **Commons**  
 The monetary platfom is **ethereum**
-<img src="https://15254b2dcaab7f5478ab-24461f391e20b7336331d5789078af53.ssl.cf1.rackcdn.com/ethereum.vanillaforums.com/favicon_85d47ba50743e3c3.ico" width="50"> 
+<img src="https://15254b2dcaab7f5478ab-24461f391e20b7336331d5789078af53.ssl.cf1.rackcdn.com/ethereum.vanillaforums.com/favicon_85d47ba50743e3c3.ico" width="50">   
+**[Try youself the mockup](http://communitycurrency.website/)**
