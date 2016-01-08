@@ -8,7 +8,7 @@ The **mint** executes monetary policy proposals voted by all **commoners**. In c
 4. The global **economic activity** in volume of transactions per time  
 5. The approved **Commons Budget** 
  
-# The proposal sets a goal in inflation.  
+The proposal sets a goal in **inflation**.  
 
 # The proposal modifies:
 1. The **monetary mass** by minting or destroying money in the Commons wallet  
@@ -19,6 +19,6 @@ The **mint** executes monetary policy proposals voted by all **commoners**. In c
 ** Members welcome **Reputation** in UoT (Units of Trust), thus activating 
 
 ***
-"...but money has become by convention a sort of representative of demand; and this is why it has the name 'money' (nomisma) - because it exists not by nature but by **law** (nomos) and it is in our power to change it ..." Aristotle, Nicomachean Ethics [1133b 1]  
+*"...but money has become by convention a sort of representative of demand; and this is why it has the name 'money' (nomisma) - because it exists not by nature but by **law** (nomos) and it is in our power to change it ..." Aristotle, Nicomachean Ethics [1133b 1]*  
 
 <img src="http://www2.open.ac.uk/openlearn/business_thinkers_static/images/aristotle.gif" width="200" />
