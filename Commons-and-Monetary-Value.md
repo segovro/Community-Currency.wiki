@@ -22,6 +22,7 @@ The budget is optimized to obtain the maximum income, and thus **optimizing the 
 #Currency value
 In this market, all salaries compare to the **Civil servants salary**, and all other prices accordingly. In average, the Civil servants salary is **one cHp per hour**. The **VALUE** of the cHp is equivalent to the goods a civil servant should be able to buy with one HOUR of work.  
 
+**[Try youself the mockup](http://communitycurrency.website/budget.html)**
 
 ***
 *"...but money has become by convention a sort of representative of demand; and this is why it has the name 'money' (nomisma) - because it exists not by nature but by law (nomos) and it is in our power to change it ..." Aristotle, Nicomachean Ethics [1133b 1]*  
