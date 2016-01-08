@@ -6,4 +6,6 @@ The currency logo is
 We measure all values against the value of one **HOUR** of service of our **commoners** to the **Commons**  
 The monetary platfom is **ethereum**
 <img src="https://15254b2dcaab7f5478ab-24461f391e20b7336331d5789078af53.ssl.cf1.rackcdn.com/ethereum.vanillaforums.com/favicon_85d47ba50743e3c3.ico" width="50">   
+
+
 **[Try youself the mockup](http://communitycurrency.website/)**
