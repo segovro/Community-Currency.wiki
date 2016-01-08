@@ -7,8 +7,8 @@
 <img src="https://cloud.githubusercontent.com/assets/6016780/12201881/9f0d5db4-b5f4-11e5-826a-1e93f7f4d106.png" width="100" />
 <img src="https://cloud.githubusercontent.com/assets/6016780/12201965/3411e66e-b5f5-11e5-856f-23beeca679c3.jpg" width="50" />
 <img src="https://cloud.githubusercontent.com/assets/6016780/12201882/9f13dbee-b5f4-11e5-84b1-95be61546c89.png" width="100" />  
-<img src="https://cloud.githubusercontent.com/assets/6016780/12201965/3411e66e-b5f5-11e5-856f-23beeca679c3.jpg" width="50" />
 
-Anybody can make transactions by paying with the **positive balance** of cHp in their **wallets**.  
-Additionally, can make transactions by paying with the **positive balance** of cHp in their **credit lines**.   
+
+Anybody, including anonymous accounts, can make transactions by paying with the **positive balance** of cHp in their **wallets**.  
+Additionally, commoners can make transactions by paying with the **positive balance** of cHp in their **credit lines**.   
 Every transactions has a **demurrage** that goes to the Commons wallet.
