@@ -8,7 +8,7 @@ The **mint** executes monetary policy proposals voted by all **commoners**. In c
 4. The global **economic activity** in volume of transactions per time  
 5. The approved **Commons Budget** 
  
-# The proposal sets a goal in **inflation**.  
+# The proposal sets a goal in inflation.  
 
 # The proposal modifies:
 1. The **monetary mass** by minting or destroying money in the Commons wallet  
