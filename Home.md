@@ -1,4 +1,6 @@
 # Welcome to the Community-Currency wiki!
+<img src="https://cloud.githubusercontent.com/assets/6016780/12217140/82da47fc-b6c5-11e5-860a-e2914923fa63.jpg" />  
+The currency is meant to be used by People's Republics managing their Commons and operating in the market as well.  
 The currency is named **_community HOUR pay_**  
 The currency symbol is **_cHp_**  
 The currency logo is   
