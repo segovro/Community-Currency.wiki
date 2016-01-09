@@ -18,8 +18,8 @@ Any commoner can endorse a P2P credit to another commoner. The amount of credit 
 * Reputation is measured in **UoT**, **Units of Trust**. The meaning is the historical accumulated reputation at endorsing successfull P2P credits, that is, credits that are paid back.  
 * The **reputation cost** at giving a credit is the amount of the credit times the duration.  
 * Once the deadline is over:
-* If the credit was successfull, the reputation is restored and **rewarded** with a certain percentage of the reputation cost. In this way, good moneylenders are stimulated to provide this service.
-* If the credit was not successfull, the reputation is not restored and even **penalized** with a certain percentage of the reputation cost. In this way, bad moneylenders are automatically restricted to provide this service. Notice that this is done automatically by the system and escapes any political influence.   
+* If the credit was *successfull*, the reputation is restored and **rewarded** with a certain percentage of the reputation cost. In this way, good moneylenders are stimulated to provide this service.
+* If the credit was *not successfull*, the reputation is not restored and even **penalized** with a certain percentage of the reputation cost. In this way, bad moneylenders are automatically restricted to provide this service. Notice that this is done automatically by the system and escapes any political influence.   
 * Optionally, the Community may select and nominate qualified "banking commoners" to do the job, according any Community selection criteria. Its up to any Community to decide if to use this risky approach. 
 
 **[Try youself the mockup](http://communitycurrency.website/endorseCredit.html)**
