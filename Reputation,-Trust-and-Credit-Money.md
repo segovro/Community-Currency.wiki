@@ -9,6 +9,9 @@ Any commoner can endorse a P2P credit to another commoner. The amount of credit 
 * Once the time is over, at trying to make a payment, the Credit Line will detract all avalailable balance to **pay back** the credit. If the balance is not enough, the credit is not paid fully back, and the credit endorser is penalized. The borrower account is blocked for any further payement and any new income will be used to pay the remainer debt.
 * The Community will take care that the borrower does not cheat the system, leaves the debt and asks or another identity. 
 
+# Endorsing a credit
+* The credit endorser will analyze the borrowers **solvency** by studying all documentation he may ask and the borrower may want to show.
+* Additionally, the borrower may **authorize** the credit endorser to access the **monitoring screen** of this account, where you can see balances, credits, average account activity, the borrowers reputation, etc..  
 
 #Reputation
 Reputation is measured in **UoT**, **Units of Trust**. 
