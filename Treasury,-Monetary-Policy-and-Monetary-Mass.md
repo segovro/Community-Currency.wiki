@@ -14,7 +14,7 @@ The proposal sets a goal in **inflation**. Not returned credits may result in in
 # The proposal modifies:
 1. The **monetary mass** by minting or destroying money in the Commune wallet  
 2. The monetary parameters  
-** **Demurrage** Rate in %, thus increasing Commons income    
+** **Demurrage** Rate in %, thus increasing the Commune's income    
 ** Money Lenders **Reputation Reward** Rate in %, thus activating credit  
 ** Members **welcome Amount** in HR, thus activating market   
 ** Members welcome **Reputation** in UoT (Units of Trust), thus activating 
