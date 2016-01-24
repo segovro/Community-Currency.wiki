@@ -10,7 +10,7 @@ The commons budget consists of:
 3. New **minted money** by the Treasury, if agreed monetary policy requires so
 
 #Expenditures 
-1. Payment of the **community services**. Civil servants salary. The communers voluntarily commit to provide a quantity of hours. The Community fixes the goals of total community service volume
+1. Payment of the **community services**. Civil servants salary. The commoners voluntarily commit to provide a quantity of hours. The Community fixes the goals of total community service volume
 2. Payment of **other expenses**, goods or services. The Community fixes the goals of total expenditures. The Commune contracts and pays these services
 3. **Destruction** of money by the Treasury, if agreed monetary policy requires so
 
