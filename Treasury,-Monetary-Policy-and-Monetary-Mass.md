@@ -1,22 +1,22 @@
 <img src="https://cloud.githubusercontent.com/assets/6016780/12201916/dd2e33d4-b5f4-11e5-8c0d-a2ce34514863.png" width="400" />  
-The **monetary mass** is administered by the **mint**.  
-The **mint** executes monetary policy proposals voted by all **commoners**. In case of a DAO, voted at the DAO. Once voted, the monetary policy becomes **law**, and is executed by the **mint**.  
+The **monetary mass** is administered by the **Treasury**.  
+The Treasury executes monetary policy proposals voted by all **commoners**. In case of a DAO, voted at the DAO. Once voted, the monetary policy becomes **law**, and is executed by the **mint**.  
    
 # The proposal analyzes:  
-1. The total **monetary mass**, minted money and credit money    
+1. The total **monetary mass**, minted money and credit money combined   
 2. The monetary mass at **commoners wallets** and at other wallets  
-3. The total **available reputation** for new credits  
+3. The total **available reputation** for new credits in **Units of Trust** 
 4. The global **economic activity** in volume of transactions per time  
 5. The approved **Commons Budget** 
  
 The proposal sets a goal in **inflation**.  
 
 # The proposal modifies:
-1. The **monetary mass** by minting or destroying money in the Commons wallet  
+1. The **monetary mass** by minting or destroying money in the Commune wallet  
 2. The monetary parameters  
 ** **Demurrage** Rate in %, thus increasing Commons income    
 ** Money Lenders **Reputation Reward** Rate in %, thus activating credit  
-** Members **welcome Amount** in cHp (community HOUR pay), thus activating market   
+** Members **welcome Amount** in HR, thus activating market   
 ** Members welcome **Reputation** in UoT (Units of Trust), thus activating 
 
 **[Try youself the mockup](http://communitycurrency.website/mint.html)**
