@@ -19,6 +19,9 @@ The proposal sets a goal in **inflation**. Not returned credits may result in in
 ** Members **welcome Amount** in HR, thus activating market   
 ** Members welcome **Reputation** in UoT (Units of Trust), thus activating 
 
+# Exchange Rate with legal tender
+While the currency is not freely exchanging in the cryptocurrencies exchange markets, the Community decides the **exchange rate** of the HR with the legal tender currency at their area. Recommended *exchange rate* is around the average HOUR labour cost.
+
 **[Try youself the mockup](http://communitycurrency.website/mint.html)**
 
 ***
