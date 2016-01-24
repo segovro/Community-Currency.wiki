@@ -1,6 +1,6 @@
 <img src="https://cloud.githubusercontent.com/assets/6016780/12201916/dd2e33d4-b5f4-11e5-8c0d-a2ce34514863.png" width="400" />  
 The **monetary mass** is administered by the **Treasury**.  
-The Treasury executes monetary policy proposals voted by all **commoners**. In case of a DAO, voted at the DAO. Once voted, the monetary policy becomes **law**, and is executed by the **mint**.  
+The Treasury executes monetary policy proposals voted by all **commoners**. In case of a DAO, voted at the DAO. Once voted, the monetary policy becomes **law**, and is executed by the Treasury.  
    
 # The proposal analyzes:  
 1. The total **monetary mass**, minted money and credit money combined   
