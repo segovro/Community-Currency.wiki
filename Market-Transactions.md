@@ -9,8 +9,9 @@
 <img src="https://cloud.githubusercontent.com/assets/6016780/12201882/9f13dbee-b5f4-11e5-84b1-95be61546c89.png" width="100" />  
 
 
-Anybody, including anonymous accounts, can make transactions in **cHp** by paying with the **positive balance** of cHp in their **wallets**.  
-Additionally, commoners can make transactions by paying with the **positive balance** of cHp in their **credit lines**.   
-Every transactions has a **demurrage** that goes to the Commons wallet.
+Anybody, including anonymous accounts, can make transactions in **HR** by paying with the **positive balance** of HR in their **wallets**.  
+Additionally, commoners can make transactions by paying with the remaining **positive balance** of HR in their **Credit Lines**. The same amount becomes a **negative balance** in their wallets. 
+At the credit *deadline* the balance in the wallet has to be positive. The credit line can be cancelled.    
+Every transactions has a **demurrage** that goes to the Commune wallet.
 
 **[Try youself the mockup](http://communitycurrency.website/payment.html)**
