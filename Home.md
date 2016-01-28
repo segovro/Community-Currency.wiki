@@ -1,6 +1,6 @@
 # Welcome to the Community-Currency wiki!
 <img src="https://cloud.githubusercontent.com/assets/6016780/12217140/82da47fc-b6c5-11e5-860a-e2914923fa63.jpg" />  
-The currency is meant to be used by People's Republics or **Communities** managing their **Commons** and operating in the market as well. The name of the community democratic governance body the **Commune** (but you may use another). 
+The currency is meant to be used by People's Republics or **Communities** managing their **Commons** and operating in the market as well. The name of the community democratic governance body is the **Commune** (but you may use another). 
 * The currency is named **_HOUR_** *(but you may use another)*   
 * The currency symbol is **_HR_** *(but you may use another)*   
 * The currency logo is *(but you may use another)*      
