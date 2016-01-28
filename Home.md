@@ -12,4 +12,4 @@ The monetary technical platfom is **ethereum**
 
 **[Try youself the mockup](http://communitycurrency.website/)**
 
-To test it on Android, download the *ethereum* client at [syng.io](https://syng.io/) and use "+ Add new app" with [https://communitycurrencyweb.ipage.com/index.html](https://communitycurrencyweb.ipage.com/index.html) 
+To test it on Android, download the *ethereum* Android client at [syng.io](https://syng.io/) and use "+ Add new app" with [https://communitycurrencyweb.ipage.com/index.html](https://communitycurrencyweb.ipage.com/index.html) 
